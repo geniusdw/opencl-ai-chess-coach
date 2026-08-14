@@ -1,0 +1,28 @@
+# Never ship secrets
+.env
+*.env
+!.env.example
+
+# Python noise
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local caches - the image rebuilds these itself
+cache/
+weights/
+.pytest_cache/
+.mypy_cache/
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore

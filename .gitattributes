@@ -1,0 +1,30 @@
+# Keep line endings sane between Windows and the Linux container.
+#
+# Without this, Git converts files to CRLF on checkout on Windows. That is
+# harmless locally, but the Dockerfile and the shell command inside it run on
+# Linux, where a stray carriage return can break a multi-line command.
+# Forcing LF for text files means what builds here is what builds on
+# Hugging Face Spaces.
+
+* text=auto eol=lf
+
+# Explicitly text, always LF.
+*.py      text eol=lf
+*.cl      text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf
+*.json    text eol=lf
+*.jsonl   text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.sh      text eol=lf
+Dockerfile        text eol=lf
+.dockerignore     text eol=lf
+.gitignore        text eol=lf
+.env.example      text eol=lf
+
+# Binary - never touch these.
+*.npz     binary
+*.png     binary
+*.jpg     binary
+*.ico     binary

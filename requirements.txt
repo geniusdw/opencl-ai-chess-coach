@@ -1,0 +1,20 @@
+# Web interface
+streamlit==1.41.1
+
+# Chess rules, notation, and the board SVG
+python-chess==1.11.2
+
+# Numerics for the encoder and the NumPy fallback engine
+numpy==2.2.1
+
+# OpenCL host bindings. This loads the system ICD loader at run time
+# (OpenCL.dll on Windows, libOpenCL.so.1 on Linux) - it does NOT link
+# against the .lib files in the SDK, which is why the empty x64 lib
+# folder in E:\OpenCL is not a problem.
+pyopencl==2025.1
+
+# TF-IDF retrieval for the RAG store
+scikit-learn==1.6.1
+
+# The LLM agent
+anthropic==0.69.0
